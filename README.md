@@ -1,1 +1,0 @@
-# vtines-wordle
